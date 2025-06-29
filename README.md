@@ -3,6 +3,7 @@
 🎓 I’m currently pursuing an **Integrated Dual Degree (CSE + AI)** at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**  
 🧠 Passionate about **Artificial Intelligence, Machine Learning, and Web Development**  
 💻 Skilled in: **Python**, **C++**, **HTML**, **GitHub**, **Jupyter Notebook** ,**CSS** ,**JS** 
+
 🚀 Built projects like:
 - 📊 **Student Performance Prediction System** using ML
 - 🍲 **Interactive Recipe Card** using HTML, CSS, and JS
