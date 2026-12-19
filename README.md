@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Prasun--13-181717?style=for-the-badge&logo=github)](https://github.com/Prasun-13)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prasun%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasun-kumar-kp2813/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C6FF6?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_LINK_HERE)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C6FF6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-1.amplify.app)
 
 <br/>
 
@@ -45,18 +45,15 @@ prasun = {
 <tr>
 <td width="50%" valign="top">
 
-### 🧪 Catalyst Screening for CO₂ → Methanol
-*Research internship · MNNIT Allahabad*
+### 🎬 Movie Recommender System
+*Machine Learning project*
 
-ML pipeline on **158 materials × 473 columns** (Pisal et al., 2025) using Adsorption Energy Distribution features.
+Recommends movies a user is likely to enjoy based on what they have already watched and liked.
 
-- 60+ engineered descriptors, correlation pruning (\|r\| > 0.9)
-- **10+ regressors** benchmarked and ensembled (XGBoost, CatBoost, LightGBM, ExtraTrees…)
-- Validated with **5-fold CV, Leave-One-Group-Out and LOOCV**
-- **SHAP**, PDPs and sensitivity analysis before ranking candidates
-- 34-page report + 7-notebook workflow
+- Built end to end in **Python**
+- Turns viewing preferences into ranked, personalised suggestions
 
-`Python` `XGBoost` `CatBoost` `SHAP` `scikit-learn`
+`Python` `Machine Learning` `Pandas` `scikit-learn`
 
 </td>
 <td width="50%" valign="top">
@@ -110,7 +107,6 @@ Forward and backward passes written by hand and verified with gradient checking.
 | 🩺 | **Healthcare Predictive Analytics** | Diabetes prediction on a 100k-row dataset; replaced SVM with Naive Bayes to cut runtime, reaching ~0.97 ROC-AUC | `Python` `scikit-learn` |
 | 📞 | **Customer Churn Prediction** | Telecom churn model on ~3.3k records comparing Logistic Regression, Random Forest and XGBoost, with SMOTE for class imbalance | `Python` `XGBoost` |
 | 🎓 | **Student Performance Prediction** | Predicts student outcomes from academic features | `Python` `scikit-learn` |
-| 🎬 | **Movie Recommender System** | Suggests movies a user is likely to enjoy based on what they've already watched and liked | `Python` `Machine Learning` |
 
 ---
 
